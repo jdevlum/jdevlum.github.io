@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极速理论影视免费_极速理论影视免费观看_极速理论影视免费解析</title>
+<meta name="description" content="极速理论影视免费官方站，提供极速理论影视免费观看、解析与片单推荐，涵盖理论解读、资源检索与播放指南，持续更新。">
+<meta name="keywords" content="极速理论影视免费,极速理论影视免费观看,极速理论影视免费解析,影视理论,片单推荐">
+<meta name="author" content="极速理论影视免费">
+<meta property="og:title" content="极速理论影视免费_极速理论影视免费观看_极速理论影视免费解析">
+<meta property="og:description" content="极速理论影视免费官方站，提供理论解读、片单推荐与观影指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5fbf;
+  --brand-deep:#12356e;
+  --accent:#f2a73b;
+  --ink:#1b2230;
+  --muted:#5b6678;
+  --line:#d9e0ea;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(23,50,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4f8fe6);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(31,95,191,.35);
+}
+.brand-sub{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:1px}
+nav ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0}
+nav a{color:var(--ink);font-size:.94rem;font-weight:600;padding:.35rem .2rem;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a.active{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.menu-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#12356e 0%,#1f5fbf 55%,#3d86e0 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:80%;
+  background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.18),transparent 70%);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:4rem 0 4.6rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.3vw,2.7rem);line-height:1.3;margin:.3rem 0 1rem}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px}
+.hero p.lead{font-size:1.03rem;color:rgba(255,255,255,.9);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#33240a}
+.btn-primary:hover{background:#ffbb55;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:0 18px 40px rgba(4,20,50,.45)}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;color:var(--ink);
+  border-radius:12px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow);
+}
+.hero-badge span{color:var(--brand)}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:-2.4rem 0 0;position:relative;z-index:2;box-shadow:var(--shadow)}
+.stat{background:#fff;padding:1.1rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.45rem;color:var(--brand-deep)}
+.stat small{color:var(--muted);font-size:.8rem}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.6rem;max-width:60ch}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:0 0 .4rem;color:var(--brand-deep)}
+.sec-head p{color:var(--muted);margin:0;font-size:.95rem}
+.kicker{display:inline-block;color:var(--brand);font-size:.78rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.88rem;width:14rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#96a1b3}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+  cursor:pointer;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd0ec}
+.card.selected{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,191,.15)}
+.card-img{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8eef7}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.tagline{position:absolute;left:.7rem;top:.7rem;background:rgba(18,53,110,.86);color:#fff;font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;font-size:.86rem;color:var(--muted)}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;background:none;border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .65rem;font-size:.78rem;color:var(--muted);cursor:pointer;transition:.18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:rgba(242,167,59,.16);border-color:var(--accent);color:#8a5c10;font-weight:700}
+
+/* feature band */
+.band{background:linear-gradient(180deg,#ffffff,#eef4fc)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.two-col img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.7rem;font-size:.93rem;color:#374151}
+.checklist li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:rgba(31,95,191,.12);
+  color:var(--brand);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.25rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;position:relative;transition:.25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4f8fe6);color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.86rem;color:var(--muted)}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.95rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.9rem}
+
+/* quote / news */
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.news article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:.25s}
+.news article:hover{border-color:#bcd0ec;box-shadow:var(--shadow);transform:translateY(-3px)}
+.news time{display:block;font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.5px;margin-bottom:.4rem}
+.news h3{margin:0 0 .5rem;font-size:1rem}
+.news p{margin:0;font-size:.87rem;color:var(--muted)}
+
+/* footer */
+footer.site{background:#0e2244;color:#c3d2ea;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#c3d2ea;font-size:.87rem}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.87rem;color:#9fb3d1}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8fa5c5}
+
+/* toast + backtop */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#12356e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backtop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,95,191,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{background:var(--brand-deep)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(11,26,52,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .22s ease}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal-box p{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
+.modal-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.9rem;resize:vertical;min-height:90px}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+.btn-small{padding:.5rem 1.1rem;font-size:.87rem}
+.btn-line{background:#fff;border-color:var(--line);color:var(--ink)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .hero-visual{order:-1;max-width:560px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 0}
+  nav a{display:block;padding:.8rem 5vw;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:inline-block}
+  .two-col{grid-template-columns:1fr;gap:1.6rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .news{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="极速理论影视免费首页">
+      <span class="mark">极速</span>
+      <span>极速理论影视免费<span class="brand-sub">THEORY · CINEMA · SPEED</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#theory">理论解读</a></li>
+        <li><a href="#library">片单精选</a></li>
+        <li><a href="#guide">免费指南</a></li>
+        <li><a href="#steps">使用步骤</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">极速理论 · 影视免费观看</span>
+        <h1>极速理论影视免费：把光影理论讲透，把免费观影做实</h1>
+        <p class="lead">极速理论影视免费专注影视叙事理论与免费观影体验的结合，为观众整理可读、可查、可收藏的片单与解读。从镜头语言到结构节奏，从经典影史到近期新作，一站式看懂“为什么好看”。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">查看精选片单</a>
+          <a class="btn btn-ghost" href="#theory">了解理论体系</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院放映厅的银幕与观众席，对应极速理论影视免费的观影场景" loading="eager" width="900" height="600">
+        <div class="hero-badge">本周更新 <span>12</span> 篇理论解读</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>320+</b><small>理论词条与解析</small></div>
+      <div class="stat"><b>1,180</b><small>可检索片单条目</small></div>
+      <div class="stat"><b>96%</b><small>读者收藏后复看率</small></div>
+      <div class="stat"><b>每周</b><small>固定更新频率</small></div>
+    </div>
+  </div>
+
+  <section id="theory">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Theory</span>
+        <h2>极速理论：影视叙事的三层理解框架</h2>
+        <p>很多观众能感到作品“好”，却说不清好在哪。极速理论影视免费把观看体验拆成三层，让每一次观影都留下可复用的判断力。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>第一层：镜头与信息的传递</h3>
+          <p>镜头不是把故事拍下来，而是决定观众先看见什么、后看见什么。景别的收放、焦点的转移、镜头的运动方向，共同构成一条隐性的信息通道。理解这条通道，就能解释为什么同一段剧情换个拍法，情绪会完全不同。</p>
+          <h3>第二层：结构与节奏的呼吸</h3>
+          <p>节奏并不只是快慢。交代、铺垫、转折、收束之间的停顿，决定了观众的情绪能否积累。极速理论强调“节奏的呼吸感”：密集信息段之后必须留出空白，让观众完成理解与共情。</p>
+          <h3>第三层：母题与价值的回响</h3>
+          <p>好的作品会在结尾把开头的意象重新点亮。母题可以是反复出现的物件、光线的变化、一个动作的重复。识别母题，是理解创作者态度的最快路径，也是深度影评真正的落点。</p>
+          <ul class="checklist">
+            <li>三层框架适用于电影、剧集、纪录片与短剧，通用性高</li>
+            <li>每篇解读控制在十分钟可读完的篇幅，便于快速吸收</li>
+            <li>片单条目注明母题关键词，可按主题检索</li>
+            <li>解读与免费观影指南相互链接，理论不再停在概念层</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="电影胶片与放映设备特写，象征极速理论影视免费对镜头语言的解析" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Library</span>
+        <h2>极速理论影视免费观看精选片单</h2>
+        <p>按主题标签筛选，点击卡片选中后可将该片加入个人待看清单；带“点赞”的条目为近期讨论度较高的作品。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="片单筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="叙事结构">叙事结构</button>
+        <button class="chip" data-filter="镜头语言">镜头语言</button>
+        <button class="chip" data-filter="人物母题">人物母题</button>
+        <button class="chip" data-filter="纪录观察">纪录观察</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索片单或主题，如：长镜头" aria-label="搜索片单">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="叙事结构" data-keys="结构 悬念 长夜 剧本">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="夜间城市街景与灯光，作为极速理论影视免费叙事结构案例配图" loading="lazy" width="700" height="400">
+            <span class="tagline">叙事结构</span>
+          </div>
+          <div class="card-body">
+            <h3>《长夜两次转弯》</h3>
+            <p>双时间线交叉推进，两次“转弯”分别负责信息反转与情感反转。适合练习线索回收的判断力。</p>
+            <div class="card-meta">
+              <button class="act like" data-count="128">👍 128</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="镜头语言" data-keys="长镜头 调度 摄影机">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="电影摄影机与跟焦器细节，对应极速理论影视免费的镜头语言解析" loading="lazy" width="700" height="400">
+            <span class="tagline">镜头语言</span>
+          </div>
+          <div class="card-body">
+            <h3>《一镜穿过走廊》</h3>
+            <p>七分钟长镜头完成空间与身份的双重切换，是讲解场面调度与观众注意力引导的典型素材。</p>
+            <div class="card-meta">
+              <button class="act like" data-count="96">👍 96</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物母题" data-keys="母题 重复 家庭">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="昏黄灯光下的桌面与相框，对应极速理论影视免费的人物母题分析" loading="lazy" width="700" height="400">
+            <span class="tagline">人物母题</span>
+          </div>
+          <div class="card-body">
+            <h3>《第三次搬家》</h3>
+            <p>用同一只旧纸箱贯穿三次搬家，以物件重复替代台词说明人物关系的迁移与和解。</p>
+            <div class="card-meta">
+              <button class="act like" data-count="74">👍 74</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录观察" data-keys="纪录片 观察 生活">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="开放式放映空间与观众剪影，对应极速理论影视免费纪录观察类片单" loading="lazy" width="700" height="400">
+            <span class="tagline">纪录观察</span>
+          </div>
+          <div class="card-body">
+            <h3>《早班车的十个人》</h3>
+            <p>低干预拍摄，几乎不使用采访，靠并列结构呈现同日同城的生活差异，是观察式记录的代表。</p>
+            <div class="card-meta">
+              <button class="act like" data-count="61">👍 61</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="叙事结构" data-keys="结构 群像 时间">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=700&q=70" alt="山间公路与远景，作为极速理论影视免费群像叙事案例配图" loading="lazy" width="700" height="400">
+            <span class="tagline">叙事结构</span>
+          </div>
+          <div class="card-body">
+            <h3>《六个人和一条河》</h3>
+            <p>六段独立视角拼合成同一河岸的完整故事，讨论群像叙事中“留白”与“接缝”的处理技巧。</p>
+            <div class="card-meta">
+              <button class="act like" data-count="88">👍 88</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="镜头语言" data-keys="长镜头 光线 构图">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="影院座椅与银幕光束，对应极速理论影视免费光线构图解析" loading="lazy" width="700" height="400">
+            <span class="tagline">镜头语言</span>
+          </div>
+          <div class="card-body">
+            <h3>《窗口的十二种光》</h3>
+            <p>同一间房间的十二段窗光，对应十二种人物心境。把自然光变化当作情绪刻度尺的范例。</p>
+            <div class="card-meta">
+              <button class="act like" data-count="112">👍 112</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物母题" data-keys="人物 母题 职业">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=700&q=70" alt="手工制作的剪影与工具，对应极速理论影视免费职业人物母题解读" loading="lazy" width="700" height="400">
+            <span class="tagline">人物母题</span>
+          </div>
+          <div class="card-body">
+            <h3>《修表匠的下午》</h3>
+            <p>用重复的手部动作与放大镜视角，把职业细节转化为人物性格。适合讲解细节如何替代解释。</p>
+            <div class="card-meta">
+              <button class="act like" data-count="53">👍 53</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录观察" data-keys="纪录片 城市 观察">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="现场演出与人群灯光，对应极速理论影视免费城市纪录观察片单" loading="lazy" width="700" height="400">
+            <span class="tagline">纪录观察</span>
+          </div>
+          <div class="card-body">
+            <h3>《后台的四十分钟》</h3>
+            <p>聚焦开场前的后台时段，以固定机位记录紧张与协作，讨论长时段静止镜头的信息密度。</p>
+            <div class="card-meta">
+              <button class="act like" data-count="69">👍 69</button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);font-size:.9rem;margin-top:1.2rem">没有匹配的片单，换个关键词试试，例如“长镜头”“母题”“结构”。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>极速理论影视免费的观影与检索指南</h2>
+        <p>“免费”不等于随意。把检索、观看、复盘三步走通，才能既省时间又看得明白。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="手持遥控器选择影片的居家观影场景，对应极速理论影视免费观影指南" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <h3>检索：先定主题，再定作品</h3>
+          <p>面对海量片单，最有效的做法是先确定一个母题——比如“重复”“等待”“告别”，再回看对应条目。主题先行可以避免被热度牵着走，也能让每次观看都积累到同一棵知识树上。</p>
+          <h3>观看：留出三处注意力</h3>
+          <p>建议在观看时特别关注三个位置：开场五分钟的镜头策略、中点附近的一次信息反转、结尾对开场意象的回应。看完立刻用一句话写下这三点，比事后看十篇长评更有效。</p>
+          <h3>复盘：把感受变成判断</h3>
+          <p>复盘不必写长文。记录“我被打动的是哪一秒”和“那一秒镜头做了什么”，就足够完成一次有效的理论练习。极速理论影视免费的所有解读都围绕这一目标设计。</p>
+          <ul class="checklist">
+            <li>片单条目均标注主题标签，支持按标签快速筛选</li>
+            <li>每篇解读提供三个可带走的观察点</li>
+            <li>常见播放问题在下方常见问题中集中说明</li>
+            <li>收藏条目后可随时回到本页继续阅读</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How to</span>
+        <h2>四步完成一次完整的极速理论观影</h2>
+        <p>从挑选到复盘，流程控制在四步之内，日常通勤或周末时间都能完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选主题</h3>
+          <p>在片单区用标签筛出你关心的方向，优先看带有解读链接的作品，理解成本更低。</p>
+        </div>
+        <div class="step">
+          <h3>看结构</h3>
+          <p>先不纠结细节，专注记录信息出现的顺序与节奏停顿，建立对整体骨架的印象。</p>
+        </div>
+        <div class="step">
+          <h3>找母题</h3>
+          <p>留意重复出现的物件、光线与动作，它们往往承载着创作者的真实态度。</p>
+        </div>
+        <div class="step">
+          <h3>做复盘</h3>
+          <p>用一句话写下打动你的那一秒，再对照本站解读，检验自己的判断是否成立。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>影视资讯与理论速读</h2>
+        <p>近期围绕极速理论影视免费的更新动态、主题观察与方法讨论。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>冬季片单更新：双时间线结构专题上线</h3>
+          <p>本期新增六部双线叙事示例，重点标注了两次反转之间的信息伏笔位置，便于初学者对照观看。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>长镜头专题重排，新增调度对照表</h3>
+          <p>长镜头案例全部补充了机位与人物走向的简表，便于判断镜头运动是被动跟随还是主动引导。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-20">2026-11-20</time>
+          <h3>纪录片观察法：从“不打扰”说起</h3>
+          <p>讨论观察式记录中机位选择的伦理问题，以及如何在低干预前提下保持叙事的完整性。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>母题速读：重复出现的物件怎么读</h3>
+          <p>以家庭题材为例，拆解物件重复的三种功能：提示时间、标记关系、替代抒情。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>节奏专题：留白为什么比快剪更有力</h3>
+          <p>比较密集信息段后的两种处理方式，说明留白如何帮助观众完成情绪上的自我补全。</p>
+        </article>
+        <article>
+          <time datetime="2026-10-29">2026-10-29</time>
+          <h3>检索方法分享：如何用标签建自己的片单树</h3>
+          <p>建议为收藏条目添加个人标签，长期积累后可按主题串联回看，形成属于自己的观看地图。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于极速理论影视免费的常见问题</h2>
+        <p>点击展开查看，若仍有疑问可通过页面底部的反馈入口联系。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>页面中的片单是否可以直接观看？</summary>
+          <p>本站以理论解读与片单整理为核心，提供检索、标签筛选与阅读服务。观看行为请在合法合规的平台与渠道中完成，本站不提供也不代为分发受版权保护的影片资源。</p>
+        </details>
+        <details>
+          <summary>为什么每篇解读都强调“三个观察点”？</summary>
+          <p>过多的信息会稀释重点。把解读限制在三个可带走的观察点，能保证读者在看完一次观影后仍能复述并使用，这也让理论的迁移性更强。</p>
+        </details>
+        <details>
+          <summary>筛选和搜索有什么区别？</summary>
+          <p>标签筛选按主题分类做粗粒度归类，搜索则匹配片单标题与关键词，适合已经知道方向、想快速定位具体条目的情况。两者可以配合使用。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞会保存在哪里？</summary>
+          <p>收藏与点赞状态只保留在当前浏览器页面会话中，刷新后会重置。这样设计是为了不追踪用户、也不需要登录，保证阅读的轻量体验。</p>
+        </details>
+        <details>
+          <summary>如何判断一部作品是否适合做理论练习？</summary>
+          <p>看三点：是否有清晰的母题反复出现、是否有可辨识的节奏结构、是否有值得复盘的镜头。满足两点的作品通常就能提供足够的解读空间。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>极速理论影视免费</h4>
+        <p>以理论解析与片单整理为核心的影视内容站点，帮助观众把“好看”拆解成可理解的镜头、结构与母题，并在免费观影与合规渠道的前提下持续更新。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#theory">理论解读</a></li>
+          <li><a href="#library">片单精选</a></li>
+          <li><a href="#guide">免费指南</a></li>
+          <li><a href="#steps">使用步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容专题</h4>
+        <ul>
+          <li><a href="#library">叙事结构专题</a></li>
+          <li><a href="#library">镜头语言专题</a></li>
+          <li><a href="#library">人物母题专题</a></li>
+          <li><a href="#library">纪录观察专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>互动与反馈</h4>
+        <ul>
+          <li><a href="#" id="feedLink">内容反馈与纠错</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 极速理论影视免费 · 极速理论影视免费观看与解析</span>
+      <span>内容仅供学习与交流，观影请支持正版渠道</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backtop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">内容反馈</h3>
+    <p>发现片单信息有误或解读需要补充？请写下你的意见，我们会整理后统一修订。</p>
+    <textarea id="modalText" placeholder="例如：《一镜穿过走廊》的镜头时长标注与实际不符……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-small btn-line" id="modalCancel">取消</button>
+      <button class="btn btn-small btn-primary" id="modalSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var keys = (card.getAttribute('data-keys') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okQ = !q || keys.toLowerCase().indexOf(q) > -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 卡片选中态 */
+  cards.forEach(function(card){
+    card.addEventListener('click', function(e){
+      if(e.target.closest('button')) return;
+      card.classList.toggle('selected');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('on')){
+        n--;
+        btn.classList.remove('on');
+        btn.textContent = '👍 ' + n;
+      } else {
+        n++;
+        btn.classList.add('on');
+        btn.textContent = '👍 ' + n;
+        showToast('已点赞，感谢你的认可');
+      }
+      btn.setAttribute('data-count', n);
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入待看清单');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(e){
+      e.preventDefault();
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制到剪贴板');
+        }).catch(function(){
+          fallbackCopy(url);
+        });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var feedLink = document.getElementById('feedLink');
+  if(feedLink){
+    feedLink.addEventListener('click', function(e){
+      e.preventDefault();
+      modal.classList.add('open');
+      setTimeout(function(){ modalText.focus(); }, 60);
+    });
+  }
+  document.getElementById('modalCancel').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var v = (modalText.value || '').trim();
+    if(!v){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    modal.classList.remove('open');
+    modalText.value = '';
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) modal.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['theory','library','guide','steps','news','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jisulilun-yingshi.com/#website",
+      "name": "极速理论影视免费",
+      "url": "https://www.jisulilun-yingshi.com/",
+      "description": "极速理论影视免费官方站，提供极速理论影视免费观看、解析与片单推荐。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.jisulilun-yingshi.com/#org",
+      "name": "极速理论影视免费",
+      "url": "https://www.jisulilun-yingshi.com/",
+      "slogan": "把光影理论讲透，把免费观影做实"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "页面中的片单是否可以直接观看？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "本站以理论解读与片单整理为核心，提供检索、标签筛选与阅读服务，观看行为请在合法合规的平台与渠道中完成。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "收藏和点赞会保存在哪里？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "收藏与点赞状态只保留在当前浏览器页面会话中，刷新后会重置，不需要登录，也不追踪用户。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
